@@ -11,6 +11,19 @@
 <updated>2026-09-16T14:00:00Z</updated>
 
 <entry>
+<id>https://www.lovelydinosaur.com/writing/pydantics-open-source-theft/</id>
+<link rel="alternate" href="https://www.lovelydinosaur.com/writing/pydantics-open-source-theft/" type="text/html"/>
+<title type="html">Pydantic's Open Source theft</title>
+<published>2025-10-06T15:15:00Z</published>
+<updated>2025-10-06T15:15:00Z</updated>
+<author>
+<name>Kim Christie</name>
+<uri>https://www.lovelydinosaur.com/</uri>
+</author>
+<summary type="html"><p>Recently Pydantic introduced <code>httpx2</code>; a fork of the widely used <code>httpx</code> package. They've quickly pushed for the industry to update a large swath of infrastructure to depend on their version, introducing a huge amount of churn.</p></summary>
+</entry>
+
+<entry>
 <id>https://www.lovelydinosaur.com/writing/in-praise-of-the-se/</id>
 <link rel="alternate" href="https://www.lovelydinosaur.com/writing/in-praise-of-the-se/" type="text/html"/>
 <title type="html">In praise of the SE</title>

@@ -122,6 +122,45 @@
 <body>
     <main>
         <p align="right"><a href="/">home</a> writing <a href="/rss/atom.xml"">feed</a></p>
+
+        <hr/>
+
+        <h2 align="center">Pydantic's Open Source theft</h2>
+ 
+        <p align="center" style="color: darkgray"><a class="permalink" href="/writing/pydantics-open-source-theft/">6th Oct 2026</a></p>
+
+<p>Recently Pydantic introduced <code>httpx2</code>; a fork of the widely used <code>httpx</code> package. They've quickly pushed for the industry to update a large swath of infrastructure to depend on their version, introducing a huge amount of churn.</p>
+
+<p>Big time players OpenAI and Anthropic <a href="https://github.com/anthropics/anthropic-sdk-python/blob/v1.0.0/MIGRATION.md#the-sdk-is-built-on-httpx2">have blindly</a> <a href="https://github.com/openai/openai-python/blob/main/httpx2.md">followed suit</a>, updating large parts of of their tooling.</p>
+
+<p>Problematically their approach here both completely unneccessary, and damaging to trust in the open source community.</p>
+
+<p>The responsible route here would have been to start by discussing what would be needed to ensure that the existing <code>httpx</code> was in active maintenance. Which issues were actually blocking a 1.0 release? Which project changes would be needed to get onto a decent release cadence?</p>
+
+<p>As it happens Samuel Colvin had offered to purchase <code>httpx</code> in March 2026... <em>"we'd be open to giving you significant financial compensation in return for transferring HTTPX to Pydantic, should you ever be interested"</em>. I'd suggested that they might instead consider sponsorship. <em>"Certainly we could have a chat & a catch up sometime? [...] The interplay with team diversity is a priority, unsurprisingly. Perhaps there's avenues around sponsored developers on the project that'd be worth exploring?"</em></p>
+
+<p>Since then they've evidently concluded that they can instead just unilaterally claim ownership of the project.</p>
+
+<p>The community seems to have quietly acquiesced to what is, essentially, a corporate takeover attempt.</p>
+
+<hr/>
+
+<br/>
+
+<p>Beyond this, the Starlette and Uvicorn projects have also been part of the part of the same corporate manovering.</p>
+
+<p>During 2025 I'd been in good faith discussions with primary maintainer Marcello Tyrelesinski, around how we could best help promote their work on the projects. The intent was to help support sponsorship of an independent open source developer, and create an oppourtunity for a fresh community approach.</p>
+
+<p>These projects were decent little pieces of work. They played a background role in helping enable a wide range of <a href="https://asgi.readthedocs.io/en/latest/implementations.html">async servers and application frameworks for Python</a>. It made sense to ensure that we work together towards ensuring they would be well supported and maintained within a decentralised and co-operative ecosystem.</p>
+
+<p>In September 2025, Marcello removed my admin access to the PyPI projects, in an attempt to pro-actively force the transfer. This was frustrating, since we'd anyways been working towards promoting their maintainership and sponsored work. They followed this by attempting to misrepresent themselves <a href="https://github.com/Kludex/starlette/blob/ff5b4df55ac4ac625582ecc446c850200c91ae64/CITATION.cff#L10">as author</a> of the projects on <a href="https://github.com/Kludex/starlette/issues/3042">multiple occasions</a>. Shortly afterwards Marcello became employed by Pydantic. At this point in time both <a href="https://starlette.dev">the Starlette docs</a> and <a href="https://github.com/pydantic/httpx2#observability-with-pydantic-logfire">HTTPX2 README</a> have become plastered with ads for Pydantic's logfire product.</p>
+
+<p>Meanwhile pull requests on all three projects - <code>httpx2</code>, <code>starlette</code>, and <code>uvicorn</code>, are being filled with momunetal amounts of utter junk and meaningless content from AI bots.</p>
+
+<p>In other areas I'm supportive of Pydantic's work, of their open source <code>pydantic</code> project, and of both the developers mentioned here. That they've felt the need to attempt to further take control of previously independant parts of the open source ecosystem reflects poorly on their position within the open source landscape.</p>
+
+<p>Regardless of the finer points of the licensing Pydantic's approach here is essentially theft. Allowing those sorts of behaviors to stand will be hugely damaging to trust in the Open Source community. We could and should be doing so much better.</p>
+
         <hr/>
         <h2 align="center">In praise of the SE</h2>
         <p align="center" style="color: darkgray"><a class="permalink" href="/writing/in-praise-of-the-se/">5th Sept 2026</a></p>
